@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Food Order Form</title>
+</head>
+<body>
+
+    <h1>Customer Food Order Form</h1>
+    <p>Please complete the form below to submit your meal preference and dietary information.</p>
+
+    <form action="#" method="post">
+        <!-- First Name -->
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" name="firstName" minlength="2" maxlength="30" required>
+        <br><br>
+
+        <!-- Last Name -->
+        <label for="lastName">Last Name:</label>
+        <input type="text" id="lastName" name="lastName" minlength="2" maxlength="30" required>
+        <br><br>
+
+        <!-- Food Choice Dropdown -->
+        <label for="foodChoice">Food Preference:</label>
+        <select id="foodChoice" name="foodChoice" required>
+            <option value="">-- Select an option --</option>
+            <option value="chicken">Chicken</option>
+            <option value="beef">Beef</option>
+            <option value="fish">Fish</option>
+        </select>
+        <br><br>
+
+        <!-- Allergy Notes -->
+        <label for="allergies">Allergy Information:</label><br>
+        <textarea id="allergies" name="allergies" rows="4" cols="40" placeholder="List any allergies here. If none, leave blank."></textarea>
+        <br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Send Order</button>
+    </form>
+
+    <br>
+    <p>Review the <a href="https://www.fda.gov/food/food-allergensgluten-free-guidance-documents-regulatory-information/food-allergies" target="_blank">FDA Food Allergen Safety Guidelines</a>.</p>
+
+</body>
+</html>

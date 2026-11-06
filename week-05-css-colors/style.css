@@ -1,0 +1,29 @@
+/* Heading 1: Green */
+h1 {
+    color: green;
+}
+
+/* Heading 2: Purple */
+h2 {
+    color: purple;
+}
+
+/* Paragraphs: Background color with contrasting text */
+p {
+    background-color: #e2e8f0;
+    color: #1a202c;
+    padding: 10px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Button: Blue background with white text */
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
