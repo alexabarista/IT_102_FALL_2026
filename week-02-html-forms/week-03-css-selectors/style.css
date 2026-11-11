@@ -1,0 +1,31 @@
+/* Class Selectors for Teams */
+.crimson {
+    color: crimson;
+}
+
+.green-team {
+    color: green;
+}
+
+.maize {
+    color: #ffcb05;
+}
+
+.red-team {
+    color: red;
+}
+
+.burnt-orange {
+    color: #bf5700;
+}
+
+/* ID Selectors for Buttons */
+#yesButton {
+    background-color: green;
+    color: white;
+}
+
+#noButton {
+    background-color: red;
+    color: white;
+}
